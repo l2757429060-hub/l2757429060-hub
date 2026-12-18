@@ -1,11 +1,3 @@
-# Hi, I'm Loading 👋
-
-> Building tools for AI agent teams, quantitative research, and everyday automation.
-
-专科在读，正在备考**专升本 · 软件工程**。喜欢把重复的事交给脚本，把复杂的系统拆成能验证的模块。
-
----
-
 ## 🧭 关注方向
 
 - **AI Agent 工程**：多智能体任务的队列、交接、审计与失败兜底
