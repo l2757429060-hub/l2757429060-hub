@@ -38,8 +38,7 @@
 ## 📈 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=l2757429060-hub&show_icons=true&theme=tokyonight&hide_border=true&locale=cn" alt="Loading's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=l2757429060-hub&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+  <img src="https://streak-stats.demolab.com?user=l2757429060-hub&theme=tokyonight&hide_border=true&locale=zh_Hans" alt="Loading 的 GitHub 贡献统计" />
 </p>
 
 ## 📫 联系我
