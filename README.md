@@ -16,6 +16,16 @@
 
 我关注的不只是「模型能不能跑」，而是：**上下文被压缩、进程被重启、任务在多个 Agent 之间交接之后，系统是否仍然可靠。** 这决定了演示能不能变成工具，也决定了研究能不能变成证据。
 
+如果要用一个画面概括这里在做的事：**让代码长出形状。**
+
+<p align="center">
+  <img src="assets/code-whale.gif" width="100%" alt="Code Whale — 代码鲸跃：由源码文字显形的鲸鱼轮廓，137 帧循环动画" />
+</p>
+
+<p align="center">
+  <sub><code>CODE WHALE</code> · 137 frames · 24 fps · 5.7s loop · silhouette rendered from source-code typography</sub>
+</p>
+
 ---
 
 ## 02 / 关注方向 · FOCUS
